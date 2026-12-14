@@ -51,7 +51,7 @@
   <h2>What the app does not do</h2>
   <ul>
     <li>It does not connect to the internet or to any server — not even to check for updates.</li>
-    <li>It does not collect, store or share personal data, usage data or diagnostics.</li>
+    <li>It does not send telemetry or collect usage reports.</li>
     <li>It does not send your commands, output, files or clipboard anywhere, and has no AI features.</li>
   </ul>
   <p>Programs you run yourself inside the terminal (for example <code>ssh</code>, <code>git push</code> or
@@ -66,6 +66,17 @@
     Resuming a session, including optional automatic resume for pinned tabs, can launch
     the separate Claude Code program, which can use the network
     under its own settings and policies.</p>
+
+  <h2>Session protection and transfers</h2>
+  <p>Protect Session is optional. While My Terminal runs, it checks protected Claude transcripts
+    every 30 seconds and saves up to three versions per conversation in
+    <code>~/Library/Application Support/My Terminal/Session Backups</code>.
+    Stopping protection keeps existing backups. Use Tools → Show Session Backups to find
+    and remove them. Uninstalling with Homebrew’s <code>--zap</code> can remove this folder.</p>
+  <p>Backups and JSONL exports are unencrypted and may contain private messages, tool results
+    and secrets. Export writes a file to the folder you choose. Protect it during transfer.
+    Import copies a trusted transcript to the local Claude Code projects folder. My Terminal
+    does not upload or sync these files.</p>
 
   <h2>What stays on your Mac</h2>
   <ul>
