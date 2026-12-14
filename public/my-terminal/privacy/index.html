@@ -61,18 +61,21 @@
   <h2>Claude Sessions</h2>
   <p>When you enable Claude Sessions, the sidebar reads parts of local Claude Code transcripts to display
     session titles, project folders and dates. Titles may include the start of your first message.
-    Double-clicking a session launches the separate Claude Code program, which can use the network
+    Hover previews show recent messages. Session Usage reads local transcripts to count tokens.
+    Markdown exports are written to the location you choose. Review them before sharing.
+    Resuming a session, including optional automatic resume for pinned tabs, can launch
+    the separate Claude Code program, which can use the network
     under its own settings and policies.</p>
 
   <h2>What stays on your Mac</h2>
   <ul>
     <li><strong>Settings</strong> in <code>~/Library/Preferences/dev.smerticariu.myterminal.plist</code>, including
-      the tabs and folders reopened after a restart.</li>
+      saved workspaces, tab groups, notes, session names and favorites.</li>
     <li><strong>Workflows and custom themes</strong> in <code>~/Library/Application Support/My Terminal</code>.</li>
     <li><strong>A completion cache</strong> in <code>~/Library/Caches/My Terminal</code>, and a temporary list of
       your shell aliases (readable only by you, deleted when the shell exits).</li>
     <li><strong>Command history</strong> is your shell's own file (e.g. <code>~/.zsh_history</code>); the app only
-      reads it to suggest commands.</li>
+      reads it to suggest and search commands. The optional command journal is stored locally.</li>
   </ul>
 
   <h2>Protections built in</h2>
